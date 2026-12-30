@@ -2,7 +2,11 @@
 
 OneCCode — среда разработки для **Windows x64**. Открывайте проекты 1С:EDT и XML-выгрузки Конфигуратора, редактируйте конфигурацию и расширения, пишите код на BSL и отлаживайте его в тестовой информационной базе.
 
-[**Скачать для Windows x64**](https://github.com/TimurDD/OneCCode_issues/releases/download/v0.1.1/OneCCode-Setup.exe) · [**Руководство (PDF)**](https://github.com/TimurDD/OneCCode_issues/releases/download/v0.1.1/OneCCode-User-Guide-RU.pdf) · [Все выпуски](https://github.com/TimurDD/OneCCode_issues/releases) · [Сообщить об ошибке](https://github.com/TimurDD/OneCCode_issues/issues/new)
+[**Скачать для Windows x64**](https://github.com/TimurDD/OneCCode_issues/releases/download/v0.1.1/OneCCode-Setup.exe) · [**Руководство (PDF)**](https://github.com/TimurDD/OneCCode_issues/releases/download/v0.1.1/OneCCode-User-Guide-RU.pdf) · [Скриншоты](#скриншоты) · [Все выпуски](https://github.com/TimurDD/OneCCode_issues/releases) · [Сообщить об ошибке](https://github.com/TimurDD/OneCCode_issues/issues/new)
+
+[![Редактор BSL с Навигатором, картой кода, структурой модуля и панелью закладок](docs/screenshots/bsl-editor.png)](docs/screenshots/bsl-editor.png?raw=1)
+
+Слева в Навигаторе видны конфигурация и расширения, справа — карта кода и структура модуля. Внизу можно найти закладку по имени, тексту строки или цвету.
 
 ## Установка и первый запуск
 
@@ -26,6 +30,35 @@ OneCCode — среда разработки для **Windows x64**. Откры�
 | Интеграции | HTTP- и Web-сервисы, пакеты XDTO и локальный MCP-сервер для подключения ИИ |
 
 В [руководстве пользователя](https://github.com/TimurDD/OneCCode_issues/releases/download/v0.1.1/OneCCode-User-Guide-RU.pdf) собраны 93 инструкции со скриншотами. Выберите задачу на странице «С чего начать» и нажмите **Снимок и действия**, чтобы увидеть нужные кнопки.
+
+## Скриншоты
+
+Нажмите на снимок, чтобы открыть его в полном размере.
+
+| Карточка документа | Управляемые формы |
+| --- | --- |
+| [![Реквизиты документа «АвансовыйОтчет» и свойства реквизита «Организация»](docs/screenshots/metadata.png)](docs/screenshots/metadata.png?raw=1) | [![Дерево элементов, реквизиты и предпросмотр формы авансового отчёта](docs/screenshots/form-designer.png)](docs/screenshots/form-designer.png?raw=1) |
+| Выберите реквизит на вкладке «Данные», чтобы изменить его тип и свойства справа. | Выберите элемент в дереве или на форме. Справа доступны его свойства и события. |
+
+| Подсказки BSL | Диагностика BSL |
+| --- | --- |
+| [![Подсказки типов, имён аргументов и сигнатуры функции СуммаКОплате](docs/screenshots/bsl-hints.png)](docs/screenshots/bsl-hints.png?raw=1) | [![Подсветка незакрытого блока Если и список сообщений под кодом](docs/screenshots/bsl-diagnostics.png)](docs/screenshots/bsl-diagnostics.png?raw=1) |
+| В строке вызова видны имена аргументов. Нажмите `Ctrl+Space`, чтобы открыть автодополнение. | Нажмите сообщение внизу, чтобы перейти к строке с ошибкой. В примере вместо `КонецЕсли` написано `КонецЦикла`. |
+
+| Конструктор запросов | Редактор СКД |
+| --- | --- |
+| [![Выбор таблиц и полей для запроса остатков товаров по складам](docs/screenshots/query-builder.png)](docs/screenshots/query-builder.png?raw=1) | [![Наборы данных, таблица полей и запрос в редакторе схемы компоновки данных](docs/screenshots/data-composition.png)](docs/screenshots/data-composition.png?raw=1) |
+| Откройте запрос из BSL по `Ctrl+Shift+Q`. Нажмите `Ctrl+Enter`, чтобы вернуть изменения в модуль. | Включите «Автозаполнение» и измените запрос внизу. Состав полей в верхней таблице обновится. |
+
+| Табличные документы | Информационные базы |
+| --- | --- |
+| [![Предпросмотр печатной формы авансового отчёта с настройкой размера бумаги и полей](docs/screenshots/print-preview.png)](docs/screenshots/print-preview.png?raw=1) | [![Дерево файловых и серверных информационных баз в группах разработки и тестирования](docs/screenshots/infobases.png)](docs/screenshots/infobases.png?raw=1) |
+| Проверьте разбиение на страницы и поля перед печатью или экспортом в PDF и XLSX. | Найдите базу по имени, адресу или группе и нажмите «Выбрать для запуска». |
+
+| История Git | Локальный MCP-сервер |
+| --- | --- |
+| [![История Git с изменениями модуля объекта по выбранному коммиту](docs/screenshots/git-history.png)](docs/screenshots/git-history.png?raw=1) | [![Настройки локального MCP-сервера с портом, разрешениями и группами команд](docs/screenshots/mcp-settings.png)](docs/screenshots/mcp-settings.png?raw=1) |
+| Выберите коммит слева и объект в центре. Справа появятся изменения в файле. | Дважды щёлкните по MCP в строке состояния. Чтение кода и нажатие кнопок разрешаются отдельно. |
 
 ## Обновление
 
