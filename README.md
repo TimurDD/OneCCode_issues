@@ -2,7 +2,7 @@
 
 OneCCode — среда разработки для **Windows x64**. Открывайте проекты 1С:EDT и XML-выгрузки Конфигуратора, редактируйте конфигурацию и расширения, пишите код на BSL и отлаживайте его в тестовой информационной базе.
 
-[**Скачать для Windows x64**](https://github.com/TimurDD/OneCCode_issues/releases/download/v0.1.1/OneCCode-Setup.exe) · [**Руководство (PDF)**](https://github.com/TimurDD/OneCCode_issues/releases/download/v0.1.1/OneCCode-User-Guide-RU.pdf) · [Скриншоты](#скриншоты) · [Все выпуски](https://github.com/TimurDD/OneCCode_issues/releases) · [Сообщить об ошибке](https://github.com/TimurDD/OneCCode_issues/issues/new?template=01-bug.yml) · [Предложить улучшение](https://github.com/TimurDD/OneCCode_issues/issues/new?template=02-feature.yml)
+[**Скачать для Windows x64**](https://github.com/TimurDD/OneCCode_issues/releases/download/v0.1.2/OneCCode-Setup.exe) · [**Руководство (PDF)**](https://github.com/TimurDD/OneCCode_issues/releases/download/v0.1.2/OneCCode-User-Guide-RU.pdf) · [Скриншоты](#скриншоты) · [Все выпуски](https://github.com/TimurDD/OneCCode_issues/releases) · [Сообщить об ошибке](https://github.com/TimurDD/OneCCode_issues/issues/new?template=01-bug.yml) · [Предложить улучшение](https://github.com/TimurDD/OneCCode_issues/issues/new?template=02-feature.yml)
 
 [![Редактор BSL с Навигатором, картой кода, структурой модуля и панелью закладок](docs/screenshots/bsl-editor.png)](docs/screenshots/bsl-editor.png?raw=1)
 
@@ -10,13 +10,13 @@ OneCCode — среда разработки для **Windows x64**. Откры�
 
 ## Установка и первый запуск
 
-[Версия 0.1.1](https://github.com/TimurDD/OneCCode_issues/releases/tag/v0.1.1) — предварительный выпуск. Для знакомства с IDE используйте копию проекта и тестовую базу.
+[Версия 0.1.2](https://github.com/TimurDD/OneCCode_issues/releases/tag/v0.1.2) — предварительный выпуск. Для знакомства с IDE используйте копию проекта и тестовую базу.
 
-1. Запустите [OneCCode-Setup.exe](https://github.com/TimurDD/OneCCode_issues/releases/download/v0.1.1/OneCCode-Setup.exe). Установщик скачает приложение, проверит SHA-256 и создаст ярлыки на рабочем столе и в меню «Пуск». Для запуска без установки скачайте [OneCCode.exe](https://github.com/TimurDD/OneCCode_issues/releases/download/v0.1.1/OneCCode.exe) и сохраните его в папке с правом записи.
+1. Запустите [OneCCode-Setup.exe](https://github.com/TimurDD/OneCCode_issues/releases/download/v0.1.2/OneCCode-Setup.exe). Установщик скачает приложение, проверит SHA-256 и создаст ярлыки на рабочем столе и в меню «Пуск». Для запуска без установки скачайте [OneCCode.exe](https://github.com/TimurDD/OneCCode_issues/releases/download/v0.1.2/OneCCode.exe) и сохраните его в папке с правом записи.
 2. Запустите OneCCode. В окне **Рабочие области** нажмите **Создать** и укажите папку проекта EDT или XML-выгрузки. Папку рабочей области можно оставить пустой — IDE выберет её автоматически.
 3. Нажмите **Сохранить**, затем **Открыть**. В Навигаторе дважды щёлкните по объекту, чтобы открыть его карточку. Для перехода к коду выберите вкладку **Модули**.
 
-Для скачивания не нужны учётная запись GitHub и SSH-ключ. Файлы выпуска 0.1.1 без цифровой подписи. Контрольные суммы программы, установщика и руководства доступны в [SHA256SUMS.txt](https://github.com/TimurDD/OneCCode_issues/releases/download/v0.1.1/SHA256SUMS.txt).
+Для скачивания не нужны учётная запись GitHub и SSH-ключ. Файлы выпуска 0.1.2 без цифровой подписи. Контрольные суммы программы, установщика и руководства доступны в [SHA256SUMS.txt](https://github.com/TimurDD/OneCCode_issues/releases/download/v0.1.2/SHA256SUMS.txt).
 
 ## Что можно делать в OneCCode
 
@@ -29,7 +29,7 @@ OneCCode — среда разработки для **Windows x64**. Откры�
 | Git | Ветки, история, коммиты, сравнение и объединение объектов метаданных, разрешение конфликтов |
 | Интеграции | HTTP- и Web-сервисы, пакеты XDTO и локальный MCP-сервер для подключения ИИ |
 
-В [руководстве пользователя](https://github.com/TimurDD/OneCCode_issues/releases/download/v0.1.1/OneCCode-User-Guide-RU.pdf) собраны 93 инструкции со скриншотами. Выберите задачу на странице «С чего начать» и нажмите **Снимок и действия**, чтобы увидеть нужные кнопки.
+В [руководстве пользователя](https://github.com/TimurDD/OneCCode_issues/releases/download/v0.1.2/OneCCode-User-Guide-RU.pdf) собраны 94 инструкции со скриншотами. Выберите задачу на странице «С чего начать» и нажмите **Снимок и действия**, чтобы увидеть нужные кнопки.
 
 ## Скриншоты
 
@@ -65,6 +65,10 @@ OneCCode — среда разработки для **Windows x64**. Откры�
 Если у вас **0.1.0**, закройте IDE и один раз запустите установщик новой версии вручную. В версии **0.1.1** и новее откройте **Настройки → Обновления OneCCode** и нажмите **Проверить обновления**. Для автоматической проверки включите **Проверять при запуске**. Чтобы получать и предварительные выпуски, установите флажок **Включать предварительные версии**. Сохраните настройки кнопкой **Применить**.
 
 ## Ошибки и предложения
+
+В OneCCode 0.1.2 откройте **Справка → Сообщить об ошибке** или **Справка → Предложить улучшение**. IDE покажет шаблон, версию и ссылку. Нажмите **Открыть GitHub**, чтобы заполнить форму в браузере. Версия IDE подставится автоматически. Файлы проекта и журнал IDE не прикладываются.
+
+Флажок **Проверить перед отправкой** включён по умолчанию. Если снять его и открыть GitHub, в следующий раз IDE сразу перейдёт к форме. Вернуть предпросмотр можно в разделе **Настройки IDE → Обратная связь на GitHub**. Обращение станет публичным только после отправки на GitHub.
 
 Проверьте [существующие обращения](https://github.com/TimurDD/OneCCode_issues/issues). Если вашей темы ещё нет, выберите подходящую форму.
 
