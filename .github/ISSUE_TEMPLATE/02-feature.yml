@@ -28,6 +28,12 @@ body:
     validations:
       required: true
 
+  - type: input
+    id: ide-version
+    attributes:
+      label: Версия OneCCode
+      description: При переходе из меню «Справка» IDE подставит версию автоматически. Если открыли форму на GitHub, поле можно пропустить.
+
   - type: dropdown
     id: area
     attributes:
