@@ -2,7 +2,7 @@
 
 OneCCode — среда разработки для **Windows x64**. Открывайте проекты 1С:EDT и XML-выгрузки Конфигуратора, редактируйте конфигурацию и расширения, пишите код на BSL и отлаживайте его в тестовой информационной базе.
 
-[**Скачать для Windows x64**](https://github.com/TimurDD/OneCCode_issues/releases/download/v0.1.1/OneCCode-Setup.exe) · [**Руководство (PDF)**](https://github.com/TimurDD/OneCCode_issues/releases/download/v0.1.1/OneCCode-User-Guide-RU.pdf) · [Скриншоты](#скриншоты) · [Все выпуски](https://github.com/TimurDD/OneCCode_issues/releases) · [Сообщить об ошибке](https://github.com/TimurDD/OneCCode_issues/issues/new)
+[**Скачать для Windows x64**](https://github.com/TimurDD/OneCCode_issues/releases/download/v0.1.1/OneCCode-Setup.exe) · [**Руководство (PDF)**](https://github.com/TimurDD/OneCCode_issues/releases/download/v0.1.1/OneCCode-User-Guide-RU.pdf) · [Скриншоты](#скриншоты) · [Все выпуски](https://github.com/TimurDD/OneCCode_issues/releases) · [Сообщить об ошибке](https://github.com/TimurDD/OneCCode_issues/issues/new?template=01-bug.yml) · [Предложить улучшение](https://github.com/TimurDD/OneCCode_issues/issues/new?template=02-feature.yml)
 
 [![Редактор BSL с Навигатором, картой кода, структурой модуля и панелью закладок](docs/screenshots/bsl-editor.png)](docs/screenshots/bsl-editor.png?raw=1)
 
@@ -66,11 +66,9 @@ OneCCode — среда разработки для **Windows x64**. Откры�
 
 ## Ошибки и предложения
 
-Проверьте [существующие обращения](https://github.com/TimurDD/OneCCode_issues/issues). Если такой темы ещё нет, [создайте обращение](https://github.com/TimurDD/OneCCode_issues/issues/new). Для предложения опишите задачу и желаемое поведение. В сообщении об ошибке укажите следующие сведения.
+Проверьте [существующие обращения](https://github.com/TimurDD/OneCCode_issues/issues). Если вашей темы ещё нет, выберите подходящую форму.
 
-- версии OneCCode, Windows и платформы 1С, если ошибка связана с ней
-- формат проекта и место возникновения ошибки
-- шаги для воспроизведения, ожидаемый и фактический результат
-- текст ошибки или обезличенный снимок экрана.
+- [Сообщить об ошибке](https://github.com/TimurDD/OneCCode_issues/issues/new?template=01-bug.yml) — укажите версию OneCCode, шаги для воспроизведения, ожидаемый и фактический результат. Фрагмент журнала можно найти в нижней панели **Операции → Журнал IDE**.
+- [Предложить улучшение](https://github.com/TimurDD/OneCCode_issues/issues/new?template=02-feature.yml) — опишите задачу, что мешает её выполнить и как должна работать IDE.
 
 **Обращения публичны.** Перед отправкой удалите из текста, скриншотов и фрагментов журнала пароли, токены, адреса серверов, персональные данные и закрытый код.
